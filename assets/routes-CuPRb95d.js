@@ -1,0 +1,1 @@
+import{u as e}from"./mock-data-B2sm-J9T.js";import{G as t,R as n,U as r}from"./index-Cy2sNJiH.js";var i=e();function a(){let{user:e,ready:a}=r();return a?e?(0,i.jsx)(t,{to:n(e.persona)}):(0,i.jsx)(t,{to:`/login`}):(0,i.jsx)(`p`,{className:`p-6 text-muted-foreground`,children:`Loading portal…`})}export{a as component};

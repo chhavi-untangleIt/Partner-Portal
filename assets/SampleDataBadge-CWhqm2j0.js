@@ -1,0 +1,1 @@
+import{u as e}from"./mock-data-B2sm-J9T.js";import{t}from"./badge-pCI-M86o.js";var n=e();function r(){return(0,n.jsx)(t,{variant:`outline`,className:`text-[11px] font-normal text-muted-foreground`,children:`Sample data`})}export{r as t};

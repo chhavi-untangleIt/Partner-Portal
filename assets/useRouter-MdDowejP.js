@@ -1,0 +1,1 @@
+import{d as e,m as t}from"./mock-data-B2sm-J9T.js";var n=t(e(),1),r=n.createContext(null);function i(e){return n.useContext(r)}export{r as n,i as t};
